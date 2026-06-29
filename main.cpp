@@ -41,8 +41,7 @@ int main() {
 	cout << "arreglo original: " << endl;
 	imprimirArreglo(arreglo, 5);
 	
-	quickSort(arreglo,0,4);
-	
+	quickSort(arreglo, 0, 4);
 	
 	cout << "arreglo ordenado: " << endl;
 	imprimirArreglo(arreglo, 5);
